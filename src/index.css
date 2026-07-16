@@ -34,6 +34,11 @@
 @theme {
   --font-sans: 'Satoshi', system-ui, sans-serif;
   --font-display: 'Archivo Black', system-ui, sans-serif;
+
+  /* Palette is monochrome (black / white / greys) like chevrolet.com. This is
+     the ONE non-neutral, used sparingly (callout dot + hero stat): Chevy gold.
+     Set it to #fff for a fully monochrome look. Utilities: bg-accent, text-accent. */
+  --color-accent: #d1b278;
 }
 
 :root {
